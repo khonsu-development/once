@@ -1,6 +1,6 @@
 [versions]
 androidAppcompat = "1.8.0"
-androidCoreKtx = "1.19.1"
+androidCoreKtx = "1.20.0"
 androidTestCore = "1.7.0"
 annotation = "1.11.0"
 gradle = "9.2.1"
